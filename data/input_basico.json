@@ -1,0 +1,8 @@
+{
+  "tasks":[
+    {"id":"A","priority":5},
+    {"id":"B","priority":10},
+    {"id":"C","priority":3}
+  ],
+  "dependencies":[["A","B"],["B","C"]]
+}
